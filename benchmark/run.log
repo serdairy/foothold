@@ -167,3 +167,10 @@ tests/functional/f/future_unicode_literals.py:5: SyntaxWarning: "\u" is an inval
 → Lightning-AI/pytorch-lightning
      312 files ·   33 changed · foothold 10% · no-churn 17% · biggest 58% · churn 28% · random 9%
 → ray-project/ray
+    2856 files ·  928 changed · foothold 9% · no-churn 0% · biggest 10% · churn 13% · random 1%
+→ mlflow/mlflow
+    1340 files ·  304 changed · foothold 51% · no-churn 34% · biggest 59% · churn 62% · random 3%
+→ streamlit/streamlit
+     546 files ·  234 changed · foothold 25% · no-churn 17% · biggest 26% · churn 27% · random 4%
+→ gradio-app/gradio
+     679 files ·  127 changed · foothold 41% · no-churn 34% · biggest 43% · churn 42% · random 3%

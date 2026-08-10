@@ -250,5 +250,53 @@
   "share_biggest": 0.5837651122625216,
   "share_churn_only": 0.2849740932642487,
   "share_random": 0.08903281519861832
+ },
+ {
+  "repo": "ray-project/ray",
+  "modules": 4667,
+  "ranked_total": 2856,
+  "changed_after": 928,
+  "changed_lines": 75851,
+  "share_foothold": 0.08706543091060105,
+  "share_no_churn": 0.004482472215264136,
+  "share_biggest": 0.09521298334893409,
+  "share_churn_only": 0.131441905841716,
+  "share_random": 0.006610328143333641
+ },
+ {
+  "repo": "mlflow/mlflow",
+  "modules": 2455,
+  "ranked_total": 1340,
+  "changed_after": 304,
+  "changed_lines": 43064,
+  "share_foothold": 0.5113784135240572,
+  "share_no_churn": 0.33536132268251906,
+  "share_biggest": 0.5886819617313765,
+  "share_churn_only": 0.6177549693479473,
+  "share_random": 0.025717536689578303
+ },
+ {
+  "repo": "streamlit/streamlit",
+  "modules": 1097,
+  "ranked_total": 546,
+  "changed_after": 234,
+  "changed_lines": 15476,
+  "share_foothold": 0.2481261307831481,
+  "share_no_churn": 0.17291289738950633,
+  "share_biggest": 0.2618247609201344,
+  "share_churn_only": 0.26718790385112434,
+  "share_random": 0.04001292323597829
+ },
+ {
+  "repo": "gradio-app/gradio",
+  "modules": 762,
+  "ranked_total": 679,
+  "changed_after": 127,
+  "changed_lines": 5855,
+  "share_foothold": 0.40905209222886424,
+  "share_no_churn": 0.34056362083689157,
+  "share_biggest": 0.42578992314261316,
+  "share_churn_only": 0.4201537147736977,
+  "share_random": 0.034801024765157985
  }
 ]
