@@ -1,6 +1,6 @@
 [project]
 name = "foothold"
-version = "0.2.4"
+version = "0.3.0"
 description = "Turn an unfamiliar repository into a reading path"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -20,8 +20,23 @@ classifiers = [
 dependencies = ["typer>=0.12", "rich>=13.7", "networkx>=3.1"]
 
 [project.optional-dependencies]
+# The grammars are 1.2 MB and only matter to repositories that contain
+# JavaScript. A Python-only install should not carry them.
+js = [
+  "tree-sitter>=0.23",
+  "tree-sitter-typescript>=0.23",
+  "tree-sitter-javascript>=0.23",
+]
 narrate = ["openai>=1.40"]
-dev = ["pytest>=8", "pytest-cov>=5", "ruff>=0.6", "mypy>=1.11"]
+dev = [
+  "pytest>=8",
+  "pytest-cov>=5",
+  "ruff>=0.6",
+  "mypy>=1.11",
+  "tree-sitter>=0.23",
+  "tree-sitter-typescript>=0.23",
+  "tree-sitter-javascript>=0.23",
+]
 
 [project.urls]
 Homepage = "https://github.com/serdairy/foothold"

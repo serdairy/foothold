@@ -1,0 +1,169 @@
+   Building foothold @ file:///Users/owner/Documents/Claude%20Cowork/foothold
+      Built foothold @ file:///Users/owner/Documents/Claude%20Cowork/foothold
+Uninstalled 1 package in 6ms
+Installed 1 package in 7ms
+→ psf/requests
+   skipped: too small, or too little changed since the cutoff
+→ pallets/flask
+   skipped: too small, or too little changed since the cutoff
+→ pallets/click
+   skipped: too small, or too little changed since the cutoff
+→ pallets/jinja
+   skipped: too small, or too little changed since the cutoff
+→ encode/httpx
+   skipped: too small, or too little changed since the cutoff
+→ encode/starlette
+   skipped: too small, or too little changed since the cutoff
+→ tiangolo/fastapi
+     429 files ·   28 changed · foothold 71% · no-churn 82% · biggest 86% · churn 78% · random 3%
+→ pydantic/pydantic
+     110 files ·   31 changed · foothold 68% · no-churn 38% · biggest 62% · churn 78% · random 18%
+→ Textualize/rich
+   skipped: too small, or too little changed since the cutoff
+→ Textualize/textual
+     259 files ·   19 changed · foothold 39% · no-churn 21% · biggest 40% · churn 65% · random 8%
+→ tqdm/tqdm
+   skipped: too small, or too little changed since the cutoff
+→ python-poetry/poetry
+     173 files ·   33 changed · foothold 37% · no-churn 25% · biggest 52% · churn 34% · random 12%
+→ pypa/pipx
+   skipped: too small, or too little changed since the cutoff
+→ pypa/setuptools
+   skipped: too small, or too little changed since the cutoff
+→ sqlalchemy/sqlalchemy
+     406 files ·  206 changed · foothold 46% · no-churn 8% · biggest 56% · churn 47% · random 4%
+→ scrapy/scrapy
+     167 files ·  127 changed · foothold 26% · no-churn 18% · biggest 30% · churn 31% · random 12%
+→ celery/celery
+     226 files ·   25 changed · foothold 45% · no-churn 23% · biggest 64% · churn 61% · random 9%
+→ kivy/kivy
+     398 files ·   50 changed · foothold 33% · no-churn 26% · biggest 33% · churn 29% · random 5%
+→ mkdocs/mkdocs
+   skipped: too small, or too little changed since the cutoff
+→ sphinx-doc/sphinx
+   skipped: too small, or too little changed since the cutoff
+→ psycopg/psycopg
+   skipped: too small, or too little changed since the cutoff
+→ aio-libs/aiohttp
+      83 files ·   42 changed · foothold 65% · no-churn 55% · biggest 71% · churn 70% · random 25%
+→ boto/boto3
+   skipped: too small, or too little changed since the cutoff
+→ docker/docker-py
+   skipped: too small, or too little changed since the cutoff
+→ paramiko/paramiko
+   skipped: too small, or too little changed since the cutoff
+→ Pylons/pyramid
+   skipped: too small, or too little changed since the cutoff
+→ falconry/falcon
+     136 files ·   15 changed · foothold 80% · no-churn 79% · biggest 74% · churn 82% · random 15%
+→ bottlepy/bottle
+   skipped: too small, or too little changed since the cutoff
+→ graphql-python/graphene
+   skipped: too small, or too little changed since the cutoff
+→ marshmallow-code/marshmallow
+   skipped: too small, or too little changed since the cutoff
+→ python-attrs/attrs
+   skipped: too small, or too little changed since the cutoff
+→ hynek/structlog
+   skipped: too small, or too little changed since the cutoff
+→ Delgan/loguru
+   skipped: too small, or too little changed since the cutoff
+→ pytest-dev/pytest
+     114 files ·   51 changed · foothold 51% · no-churn 35% · biggest 55% · churn 60% · random 19%
+→ nedbat/coveragepy
+   skipped: too small, or too little changed since the cutoff
+→ PyCQA/flake8
+   skipped: too small, or too little changed since the cutoff
+→ PyCQA/isort
+   skipped: too small, or too little changed since the cutoff
+→ psf/black
+tests/data/cases/docstring.py:163: SyntaxWarning: "\ " is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\ "? A raw string is also an option.
+tests/data/cases/docstring.py:169: SyntaxWarning: "\ " is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\ "? A raw string is also an option.
+tests/data/cases/docstring.py:174: SyntaxWarning: "\ " is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\ "? A raw string is also an option.
+tests/data/cases/docstring.py:179: SyntaxWarning: "\ " is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\ "? A raw string is also an option.
+tests/data/cases/docstring.py:226: SyntaxWarning: "\ " is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\ "? A raw string is also an option.
+tests/data/cases/docstring.py:391: SyntaxWarning: "\ " is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\ "? A raw string is also an option.
+tests/data/cases/docstring.py:397: SyntaxWarning: "\ " is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\ "? A raw string is also an option.
+tests/data/cases/docstring.py:402: SyntaxWarning: "\ " is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\ "? A raw string is also an option.
+tests/data/cases/docstring.py:408: SyntaxWarning: "\ " is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\ "? A raw string is also an option.
+tests/data/cases/docstring.py:455: SyntaxWarning: "\ " is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\ "? A raw string is also an option.
+tests/data/cases/docstring_no_string_normalization.py:108: SyntaxWarning: "\ " is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\ "? A raw string is also an option.
+tests/data/cases/docstring_no_string_normalization.py:114: SyntaxWarning: "\ " is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\ "? A raw string is also an option.
+tests/data/cases/docstring_no_string_normalization.py:119: SyntaxWarning: "\ " is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\ "? A raw string is also an option.
+tests/data/cases/docstring_no_string_normalization.py:234: SyntaxWarning: "\ " is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\ "? A raw string is also an option.
+tests/data/cases/docstring_no_string_normalization.py:240: SyntaxWarning: "\ " is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\ "? A raw string is also an option.
+tests/data/cases/docstring_no_string_normalization.py:245: SyntaxWarning: "\ " is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\ "? A raw string is also an option.
+tests/data/cases/pep_701.py:134: SyntaxWarning: "\{" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\{"? A raw string is also an option.
+tests/data/cases/pep_701.py:135: SyntaxWarning: "\{" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\{"? A raw string is also an option.
+tests/data/cases/pep_701.py:135: SyntaxWarning: "\}" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\}"? A raw string is also an option.
+tests/data/cases/pep_701.py:136: SyntaxWarning: "\{" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\{"? A raw string is also an option.
+tests/data/cases/pep_701.py:273: SyntaxWarning: "\{" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\{"? A raw string is also an option.
+tests/data/cases/pep_701.py:274: SyntaxWarning: "\{" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\{"? A raw string is also an option.
+tests/data/cases/pep_701.py:274: SyntaxWarning: "\}" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\}"? A raw string is also an option.
+tests/data/cases/pep_701.py:275: SyntaxWarning: "\{" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\{"? A raw string is also an option.
+   skipped: too small, or too little changed since the cutoff
+→ python/mypy
+     364 files ·   99 changed · foothold 33% · no-churn 15% · biggest 46% · churn 45% · random 5%
+→ pylint-dev/pylint
+doc/data/messages/a/anomalous-backslash-in-string/bad.py:1: SyntaxWarning: "\z" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\z"? A raw string is also an option.
+doc/data/messages/a/anomalous-unicode-escape-in-string/bad.py:1: SyntaxWarning: "\u" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\u"? A raw string is also an option.
+tests/functional/a/anomalous_backslash_escape.py:4: SyntaxWarning: "\z" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\z"? A raw string is also an option.
+tests/functional/a/anomalous_backslash_escape.py:5: SyntaxWarning: "\z" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\z"? A raw string is also an option.
+tests/functional/a/anomalous_backslash_escape.py:6: SyntaxWarning: "\z" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\z"? A raw string is also an option.
+tests/functional/a/anomalous_backslash_escape.py:8: SyntaxWarning: "\z" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\z"? A raw string is also an option.
+tests/functional/a/anomalous_backslash_escape.py:12: SyntaxWarning: "\z" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\z"? A raw string is also an option.
+tests/functional/a/anomalous_backslash_escape.py:15: SyntaxWarning: "\z" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\z"? A raw string is also an option.
+tests/functional/a/anomalous_unicode_escape.py:5: SyntaxWarning: "\u" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\u"? A raw string is also an option.
+tests/functional/a/anomalous_unicode_escape.py:6: SyntaxWarning: "\U" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\U"? A raw string is also an option.
+tests/functional/a/anomalous_unicode_escape.py:8: SyntaxWarning: "\N" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\N"? A raw string is also an option.
+tests/functional/e/excess_escapes.py:7: SyntaxWarning: "\[" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\["? A raw string is also an option.
+tests/functional/e/excess_escapes.py:8: SyntaxWarning: "\/" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\/"? A raw string is also an option.
+tests/functional/e/excess_escapes.py:9: SyntaxWarning: "\`" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\`"? A raw string is also an option.
+tests/functional/e/excess_escapes.py:16: SyntaxWarning: "\o" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\o"? A raw string is also an option.
+tests/functional/e/excess_escapes.py:18: SyntaxWarning: "\8" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\8"? A raw string is also an option.
+tests/functional/e/excess_escapes.py:31: SyntaxWarning: "\P" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\P"? A raw string is also an option.
+tests/functional/f/future_unicode_literals.py:5: SyntaxWarning: "\u" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\u"? A raw string is also an option.
+doc/data/messages/a/anomalous-backslash-in-string/bad.py:1: SyntaxWarning: "\z" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\z"? A raw string is also an option.
+doc/data/messages/a/anomalous-unicode-escape-in-string/bad.py:1: SyntaxWarning: "\u" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\u"? A raw string is also an option.
+tests/functional/a/anomalous_backslash_escape.py:4: SyntaxWarning: "\z" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\z"? A raw string is also an option.
+tests/functional/a/anomalous_backslash_escape.py:5: SyntaxWarning: "\z" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\z"? A raw string is also an option.
+tests/functional/a/anomalous_backslash_escape.py:6: SyntaxWarning: "\z" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\z"? A raw string is also an option.
+tests/functional/a/anomalous_backslash_escape.py:8: SyntaxWarning: "\z" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\z"? A raw string is also an option.
+tests/functional/a/anomalous_backslash_escape.py:12: SyntaxWarning: "\z" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\z"? A raw string is also an option.
+tests/functional/a/anomalous_backslash_escape.py:15: SyntaxWarning: "\z" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\z"? A raw string is also an option.
+tests/functional/a/anomalous_unicode_escape.py:5: SyntaxWarning: "\u" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\u"? A raw string is also an option.
+tests/functional/a/anomalous_unicode_escape.py:6: SyntaxWarning: "\U" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\U"? A raw string is also an option.
+tests/functional/a/anomalous_unicode_escape.py:8: SyntaxWarning: "\N" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\N"? A raw string is also an option.
+tests/functional/e/excess_escapes.py:7: SyntaxWarning: "\[" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\["? A raw string is also an option.
+tests/functional/e/excess_escapes.py:8: SyntaxWarning: "\/" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\/"? A raw string is also an option.
+tests/functional/e/excess_escapes.py:9: SyntaxWarning: "\`" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\`"? A raw string is also an option.
+tests/functional/e/excess_escapes.py:16: SyntaxWarning: "\o" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\o"? A raw string is also an option.
+tests/functional/e/excess_escapes.py:18: SyntaxWarning: "\8" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\8"? A raw string is also an option.
+tests/functional/e/excess_escapes.py:31: SyntaxWarning: "\P" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\P"? A raw string is also an option.
+tests/functional/f/future_unicode_literals.py:5: SyntaxWarning: "\u" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\u"? A raw string is also an option.
+    1097 files ·   48 changed · foothold 17% · no-churn 3% · biggest 33% · churn 26% · random 2%
+→ jazzband/pip-tools
+   skipped: too small, or too little changed since the cutoff
+→ theskumar/python-dotenv
+   skipped: too small, or too little changed since the cutoff
+→ Yelp/detect-secrets
+   skipped: too small, or too little changed since the cutoff
+→ mwaskom/seaborn
+   skipped: too small, or too little changed since the cutoff
+→ plotly/plotly.py
+    1625 files ·   16 changed · foothold 26% · no-churn 19% · biggest 25% · churn 52% · random 2%
+→ altair-viz/altair
+      81 files ·   17 changed · foothold 38% · no-churn 28% · biggest 37% · churn 37% · random 27%
+→ networkx/networkx
+     394 files ·   45 changed · foothold 5% · no-churn 2% · biggest 4% · churn 5% · random 5%
+→ sympy/sympy
+     874 files ·  100 changed · foothold 25% · no-churn 4% · biggest 18% · churn 27% · random 2%
+→ scikit-image/scikit-image
+     380 files ·  186 changed · foothold 23% · no-churn 32% · biggest 41% · churn 24% · random 6%
+→ statsmodels/statsmodels
+     694 files ·  694 changed · foothold 10% · no-churn 8% · biggest 24% · churn 14% · random 3%
+→ huggingface/datasets
+     115 files ·   29 changed · foothold 58% · no-churn 56% · biggest 83% · churn 61% · random 18%
+→ Lightning-AI/pytorch-lightning
+     312 files ·   33 changed · foothold 10% · no-churn 17% · biggest 58% · churn 28% · random 9%
+→ ray-project/ray

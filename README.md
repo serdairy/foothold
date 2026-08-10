@@ -7,9 +7,9 @@
 [![Checked with mypy](https://img.shields.io/badge/mypy-strict-blue.svg)](https://mypy-lang.org/)
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 
-**Which 20 files should I read first?** Foothold answers that for a Python repository in
-under a second, without an API key — the foothold you need before you can start climbing
-an unfamiliar codebase.
+**Which 20 files should I read first?** Foothold answers that for a Python, TypeScript or
+JavaScript repository in under a second, without an API key — the foothold you need
+before you can start climbing an unfamiliar codebase.
 
 ```console
 $ foothold map ~/src/rich
@@ -34,6 +34,9 @@ Two ways to run it. On your machine:
 
 ```console
 uv tool install foothold && foothold map .
+
+# TypeScript and JavaScript need the grammars (1.2 MB):
+uv tool install 'foothold[js]'
 ```
 
 Or in CI, where every pull request gets the reading path as a comment:
@@ -42,7 +45,7 @@ Or in CI, where every pull request gets the reading path as a comment:
 - uses: actions/checkout@v7
   with:
     fetch-depth: 0          # the churn signal needs real history
-- uses: serdairy/foothold@v0.2.4
+- uses: serdairy/foothold@v0.3.0
   with:
     comment: "true"         # needs permissions: pull-requests: write
 ```
@@ -101,7 +104,7 @@ permission:
 - uses: actions/checkout@v7
   with:
     fetch-depth: 0        # the churn signal needs real history
-- uses: serdairy/foothold@v0.2.4
+- uses: serdairy/foothold@v0.3.0
   with:
     top: "20"
 ```
@@ -115,7 +118,7 @@ permissions:
   pull-requests: write
 
 # ...
-      - uses: serdairy/foothold@v0.2.4
+      - uses: serdairy/foothold@v0.3.0
         with:
           comment: "true"
 ```
@@ -126,7 +129,7 @@ permissions:
 | `command` | `map` | `map`, `docs` or `issues` |
 | `top` | `20` | How many files to report |
 | `output` | `ARCHITECTURE.md` | File written when `command: docs` |
-| `version` | latest | Pin a foothold version, e.g. `0.2.4` |
+| `version` | latest | Pin a foothold version, e.g. `0.3.0` |
 | `summary` | `true` | Write the result to the job summary |
 | `since` | — | Scope to files changed since a ref; `auto` uses the PR base branch |
 | `comment` | `false` | Post the result as one pull request comment, edited in place |
@@ -185,6 +188,28 @@ carry a stale answer with it.
 
 `foothold cache` prints the location and size; `foothold cache --clear` empties it;
 `--no-cache` skips it for one run.
+
+## Languages
+
+| Language | Extensions | How imports resolve |
+|---|---|---|
+| Python | `.py` | stdlib `ast`; dotted module names, relative imports resolved against the package |
+| TypeScript | `.ts` `.tsx` `.mts` `.cts` | tree-sitter; paths resolved against the files that exist |
+| JavaScript | `.js` `.jsx` `.mjs` `.cjs` | tree-sitter; `import`, `export ... from`, `require()` and dynamic `import()` |
+
+Python support needs nothing extra. The other two need `pip install 'foothold[js]'`, which
+adds 1.2 MB of tree-sitter grammars — a Python-only repository should not pay for them. If
+a repository contains TypeScript and the grammars are missing, foothold says so rather
+than quietly reporting on half of it.
+
+A specifier written as `./create.js` resolves to `create.ts` when that is the file on
+disk, because TypeScript's ESM rules require the output extension in the import. Without
+that rule a modern TypeScript project resolves to nothing: `got` has 79 source files and
+produced zero edges until it was handled.
+
+Known gaps, stated rather than guessed: `tsconfig.json` path aliases (`@app/*`) are not
+read, so those imports look external; `.d.ts` declaration files are skipped, because
+`types.d.ts` and `types.ts` would otherwise collapse into one node.
 
 ## How the ranking works
 
@@ -285,9 +310,10 @@ Stated plainly, because the alternative wastes your time:
 |---|---|---|
 | **v0.1** | `map`, `docs`, `issues`, `explain`; GitHub Action; Python | **shipped** |
 | **v0.2** | Content-hash cache; `--since` diff scope; PR comments | **shipped** |
-| v0.3 | tree-sitter parsers: TypeScript, JavaScript, Go | next |
-| v0.4 | `tour` with personas; PR-scoped reading paths | planned |
-| v0.5 | Monorepo support; call-graph edges, not just imports | planned |
+| **v0.3** | tree-sitter parsers: TypeScript and JavaScript | **shipped** |
+| v0.4 | Go; `tsconfig` path aliases | next |
+| v0.5 | `tour` with personas | planned |
+| v0.6 | Monorepo support; call-graph edges, not just imports | planned |
 | v1.0 | Stable JSON schema; benchmark suite against hand-written docs | planned |
 
 Non-goals: replacing hand-written design documents, reviewing code, running as a hosted

@@ -5,7 +5,7 @@ from __future__ import annotations
 from pathlib import Path
 
 from foothold.cache import ParseCache
-from foothold.collectors import churn_by_path, collect_markers, collect_modules
+from foothold.collectors import churn_by_path, collect_js_ts, collect_markers, collect_modules
 from foothold.config import Config
 from foothold.graph import build_graph, find_cycles, find_entrypoints, rank
 from foothold.models import Module, RepoMap, Score
@@ -27,6 +27,10 @@ def analyze(root: Path, config: Config | None = None, *, use_cache: bool = True)
     cache = ParseCache(root, enabled=use_cache)
     cache.load()
     modules, edges = collect_modules(root, config.excludes, cache)
+    js_modules, js_edges = collect_js_ts(root, config.excludes, cache)
+    # Names cannot collide: Python modules are dotted, JavaScript ones are paths.
+    modules.update(js_modules)
+    edges.extend(js_edges)
     cache.save()
     graph = build_graph(modules, edges, root_alias=root.name)
     churn = churn_by_path(root)

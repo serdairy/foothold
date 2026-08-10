@@ -6,6 +6,37 @@ All notable changes are documented here. Format follows
 
 ## [Unreleased]
 
+## [0.3.0]
+
+### Added
+
+- **TypeScript and JavaScript.** `.ts`, `.tsx`, `.mts`, `.cts`, `.js`, `.jsx`, `.mjs`
+  and `.cjs`, parsed with tree-sitter — which reads without executing, the same
+  guarantee the Python collector has always given. `import`, `export ... from`,
+  `require()` and dynamic `import()` all produce edges, and `import type` produces
+  a type edge that cannot close a cycle.
+- The grammars are an optional extra: `pip install 'foothold[js]'`, 1.2 MB. A
+  Python-only repository does not pay for them, and a repository that needs them
+  is told so instead of being quietly analysed in half. The GitHub Action installs
+  them by default.
+
+### Fixed
+
+- Importing `foothold` from a source checkout raised `PackageNotFoundError`
+  because the version is read from installed package metadata. Running the
+  benchmark from a clone was enough to hit it.
+
+### Notes on resolution
+
+- `./create.js` resolves to `create.ts` when that is what exists on disk, as
+  TypeScript's ESM rules require. Without this, `got` — 79 source files — produced
+  zero edges.
+- `tsconfig.json` path aliases are not read yet, so `@app/thing` looks external.
+  `.d.ts` files are skipped so they cannot collide with their implementation.
+- Type-only edges currently count the same as runtime edges when ranking. On `got`
+  that is 41 edges of 203, and whether they should weigh less is a question the
+  benchmark is meant to answer, not one to settle by taste.
+
 ## [0.2.4]
 
 ### Fixed

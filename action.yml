@@ -85,10 +85,12 @@ runs:
         VERSION: ${{ inputs.version }}
       run: |
         set -euo pipefail
+        # The [js] extra pulls the tree-sitter grammars (1.2 MB). In CI that is
+        # noise; silently skipping a repository's TypeScript is not.
         if [ -n "$VERSION" ]; then
-          python -m pip install --quiet "foothold==$VERSION"
+          python -m pip install --quiet "foothold[js]==$VERSION"
         else
-          python -m pip install --quiet foothold
+          python -m pip install --quiet "foothold[js]"
         fi
         foothold --version
 

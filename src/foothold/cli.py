@@ -16,6 +16,7 @@ from foothold.collectors import changed_paths
 from foothold.config import Config
 from foothold.focus import focus_on
 from foothold.issues import propose
+from foothold.models import RepoMap
 from foothold.narrator import NarratorError, narrate
 from foothold.narrator.client import build_context, estimate_tokens
 from foothold.render import render_architecture, render_focus, render_map
@@ -44,6 +45,21 @@ def main(
     """Foothold reads a repository the way a senior engineer does on day one."""
 
 
+def _warn_about_missing_grammars(root: Path, repo: RepoMap) -> None:
+    """Silence is the wrong answer when half the repository was skipped."""
+    from foothold.collectors import js_ts
+
+    if js_ts.available():
+        return
+    for file in root.rglob("*"):
+        if file.suffix in js_ts.EXTENSIONS and "node_modules" not in file.parts:
+            err.print(
+                "[yellow]This repository contains TypeScript or JavaScript, which was "
+                "skipped.[/yellow] Install the grammars with: pip install 'foothold[js]'"
+            )
+            return
+
+
 @app.command("map")
 def map_cmd(
     path: Path = typer.Argument(Path("."), help="Repository root."),
@@ -57,8 +73,11 @@ def map_cmd(
     """Rank the files that hold the repository together. Offline, no API key."""
     root = path.resolve()
     repo = analyze(root, use_cache=not no_cache)
+    _warn_about_missing_grammars(root, repo)
     if not repo.modules:
-        err.print("[red]No Python modules found.[/red] Foothold is Python-only for now.")
+        err.print(
+            "[red]No source files found.[/red] Foothold reads Python, TypeScript and JavaScript."
+        )
         raise typer.Exit(1)
 
     focus = None
