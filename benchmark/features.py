@@ -25,9 +25,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from run import CUTOFF, MIN_MODULES, WORK, clone, git  # noqa: E402
+from run import CUTOFF, MIN_MODULES, WORK, clone, git
 
-from foothold.analyze import analyze  # noqa: E402
+from foothold.analyze import analyze
 
 
 def features_for(repo_name: str, root: Path) -> dict[str, object] | None:
@@ -90,7 +90,7 @@ def main() -> None:
             continue
         try:
             row = features_for(full, dest)
-        except Exception as exc:  # noqa: BLE001
+        except Exception as exc:
             print(f"   skipped: {type(exc).__name__}: {exc}"[:160], flush=True)
             row = None
         shutil.rmtree(dest, ignore_errors=True)
